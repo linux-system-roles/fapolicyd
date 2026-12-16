@@ -1,6 +1,14 @@
 Changelog
 =========
 
+[1.5.1] - 2026-12-16
+--------------------
+
+### Other Changes
+
+- ci: install virtualenv<21.16 for the ansible-test py39 job (#160)
+- test: Terminate the test user manager before removing the test user (#161)
+
 [1.5.0] - 2026-11-23
 --------------------
 
