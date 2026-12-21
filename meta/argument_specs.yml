@@ -107,3 +107,21 @@ argument_specs:
               - absent
             description: >
               Whether the rules file should be present or absent.
+      fapolicyd_db_max_size:
+        type: int
+        default: 50
+        description: >
+          Maximum size of the fapolicyd trust database (in MB).
+      fapolicyd_subj_cache_size:
+        type: int
+        default: 1549
+        description: >
+          Maximum number of entries in the subject cache.
+          Subjects are processes and applications requesting
+          access to files.
+      fapolicyd_obj_cache_size:
+        type: int
+        default: 8191
+        description: >
+          Maximum number of entries in the object cache.
+          Objects are files and other resources being accessed.
