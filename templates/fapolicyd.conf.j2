@@ -12,9 +12,9 @@ uid = fapolicyd
 gid = fapolicyd
 do_stat_report = 1
 detailed_report = 1
-db_max_size = 50
-subj_cache_size = 1549
-obj_cache_size = 8191
+db_max_size = {{ fapolicyd_db_max_size }}
+subj_cache_size = {{ fapolicyd_subj_cache_size }}
+obj_cache_size = {{ fapolicyd_obj_cache_size }}
 {% if __fapolicyd_watch_fs_supported %}
 watch_fs = {{ fapolicyd_setup_watch_fs | join(',') }}
 {% endif %}

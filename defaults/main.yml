@@ -37,3 +37,14 @@ fapolicyd_setup_watch_fs: [ext2, ext3, ext4, tmpfs, xfs, vfat, iso9660, btrfs]
 # fapolicyd rules files in /etc/fapolicyd/rules.d
 # list of dicts with name, content, and optional state (present/absent)
 fapolicyd_rules_files: []
+
+# Maximum size of the fapolicyd trust database (in MB).
+fapolicyd_db_max_size: 50
+
+# Maximum number of entries in the subject cache.
+# Subjects are processes and applications requesting access to files.
+fapolicyd_subj_cache_size: 1549
+
+# Maximum number of entries in the object cache.
+# Objects are files and other resources being accessed.
+fapolicyd_obj_cache_size: 8191

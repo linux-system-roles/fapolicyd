@@ -71,6 +71,18 @@ fapolicyd_rules_files:
     state: absent
 ```
 
+### fapolicyd_db_max_size
+
+Default 50 - Maximum size of the fapolicyd trust database (in MB).
+
+### fapolicyd_subj_cache_size
+
+Default 1549 - Maximum number of entries in the subject cache. Subjects are processes and applications requesting access to files.
+
+### fapolicyd_obj_cache_size
+
+Default 8191 - Maximum number of entries in the object cache. Objects are files and other resources being accessed.
+
 ## Example Playbook
 
 ```yaml
