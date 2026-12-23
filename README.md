@@ -80,7 +80,6 @@ Default 1549 - Maximum number of entries in the subject cache. Subjects are proc
 ### fapolicyd_obj_cache_size
 Default 8191 - Maximum number of entries in the object cache. Objects are files and other resources being accessed.
 
-
 ## Example Playbook
 
 ```yaml
